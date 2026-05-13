@@ -1,0 +1,2 @@
+"""Hacker Bot application package."""
+

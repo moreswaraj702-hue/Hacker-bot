@@ -1,0 +1,10 @@
+app:
+  name: Hacker Bot
+  env: development
+  debug: true
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  logs: logs
+

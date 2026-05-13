@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hacker-bot"
+version = "0.1.0"
+description = "End-to-end project scaffold for Hacker Bot."
+readme = "README.md"
+requires-python = ">=3.11"
+
+authors = [
+  { name = "Hacker Bot Team" }
+]
+
+dependencies = [
+    "faiss-cpu>=1.7,<2",
+    "sentence-transformers>=2.7,<3",
+    "rank-bm25>=0.2,<1",
+    "pytesseract",
+    "requests>=2.30",
+    "pymupdf>=1.23",
+    "langchain-text-splitters>=0.2,<1",
+    "numpy>=1.26",
+    "torch>=2.2,<2.4",
+    "transformers>=4.40,<5",
+    "scikit-learn",
+    "Pillow>=10.0.0"
+]
+
+[project.scripts]
+hacker-bot = "app.main:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-mock"
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+exclude = ["data*", "notebooks*", "config*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = " -W ignore::DeprecationWarning"
+markers = [
+    "unit: fast tests",
+    "integration: full pipeline tests"
+]

@@ -1,0 +1,23 @@
+[
+  {"query": "What is TCP/IP?", "expected": "TCP/IP is a networking protocol suite"},
+  {"query": "What is DNS?", "expected": "DNS translates domain names to IP addresses"},
+  {"query": "What is a white hat hacker?", "expected": "ethical hacker who tests security"},
+
+  {"query": "Explain TCP three-way handshake", "expected": "SYN SYN-ACK ACK"},
+  {"query": "Difference between TCP and UDP", "expected": "TCP reliable UDP fast"},
+  {"query": "What is ARP protocol?", "expected": "maps IP to MAC address"},
+  {"query": "What is port scanning?", "expected": "technique to discover open ports"},
+  {"query": "What is packet sniffing?", "expected": "capturing network packets"},
+  {"query": "What is a reverse shell?", "expected": "target connects back to attacker"},
+  {"query": "What is privilege escalation?", "expected": "gain higher access rights"},
+  {"query": "What is buffer overflow?", "expected": "memory overflow exploit"},
+  {"query": "What is Metasploit?", "expected": "penetration testing framework"},
+  {"query": "What is SQL injection?", "expected": "inject malicious SQL queries"},
+  {"query": "What is XSS?", "expected": "cross-site scripting attack"},
+  {"query": "What is firewall?", "expected": "filters network traffic"},
+  {"query": "What is IDS vs IPS?", "expected": "detection vs prevention systems"},
+  {"query": "What is phishing?", "expected": "social engineering attack"},
+  {"query": "What is brute force attack?", "expected": "try many passwords"},
+  {"query": "What is hashing?", "expected": "one-way function"},
+  {"query": "What is encryption?", "expected": "convert data into secure format"}
+]
